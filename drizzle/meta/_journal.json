@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1783162357153,
+      "tag": "0000_swift_the_hunter",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1783162723435,
+      "tag": "0001_perfect_carnage",
+      "breakpoints": true
+    }
+  ]
+}

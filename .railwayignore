@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env.example
+README.md
+.DS_Store
+node_modules
+dist
+build
+*.log
+.vscode
+.idea
